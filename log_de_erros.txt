@@ -1,0 +1,4 @@
+ERRO: Venda de 'uva' falhou. Estoque: 30, Pedido: 35.
+ERRO: Tentativa de venda de 'abacaxi', produto não cadastrado.
+ERRO: Tentativa de venda de 'limao', produto não cadastrado.
+ERRO: Venda de 'banana' falhou. Estoque: 75, Pedido: 100.
